@@ -79,6 +79,10 @@ URI Data structure:
 - [x] Smart Contract Creating ERC721
   - [ ] Properties and registry of CCTokens (Research)
   - [ ] Basic ERC721 Test Script
+    - [ ] Add NFTs and IPFS Gateway from .env
+    - [x] Basic ERC721 tests
+    - [ ] Test enumerable
+    - [ ] Document .env Structure
 - [ ] Auction Contract ( Owner of ERC721 )
   - [ ] Random GiveAway Function
   - [ ] Giveaway Function (testing)
