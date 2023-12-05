@@ -81,7 +81,7 @@ URI Data structure:
   - [ ] Basic ERC721 Test Script
     - [ ] Add NFTs and IPFS Gateway from .env
     - [x] Basic ERC721 tests
-    - [ ] Test enumerable
+    - [x] Test enumerable
     - [ ] Document .env Structure
 - [ ] Auction Contract ( Owner of ERC721 )
   - [ ] Random GiveAway Function
