@@ -6,9 +6,15 @@ import { DCO2s } from "src/DCO2s.sol";
 
 contract DCO2sScript is Script {
     DCO2s public dco2sc;
+    string public baseURI;
 
     function setUp() public {
-        dco2sc = new DCO2s(0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266, 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266, "DCO2s", "DCO2");
+        baseURI = "https://gateway.decentralizedscience.org/ipfs/";
+        dco2sc = new DCO2s(0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266,
+                           0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266,
+                           baseURI,
+                           "DCO2s",
+                           "DCO2");
         console2.log("The DCO2s contract address is: ", address(dco2sc));
     }
 
