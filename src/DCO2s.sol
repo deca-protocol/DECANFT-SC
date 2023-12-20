@@ -10,18 +10,21 @@ import "@openzeppelin/contracts/access/AccessControl.sol";
 contract DCO2s is ERC721, ERC721Enumerable, ERC721URIStorage, AccessControl {
     bytes32 public constant MINTER_ROLE = keccak256("MINTER_ROLE");
     uint256 private _nextTokenId;
+    string bURI;
 
     constructor(
         address defaultAdmin,
         address minter,
+        string memory baseURI,
         string memory name, string memory symbol)
         ERC721(name, symbol) {
         _grantRole(DEFAULT_ADMIN_ROLE, defaultAdmin);
         _grantRole(MINTER_ROLE, minter);
+        bURI = baseURI;
     }
 
-    function _baseURI() internal pure override returns (string memory) {
-        return "https://gateway.decentralizedscience.org/ipfs/";
+    function _baseURI() internal view override returns (string memory) {
+        return bURI;
     }
 
     function safeMint(address to, string memory uri) public onlyRole(MINTER_ROLE) {
