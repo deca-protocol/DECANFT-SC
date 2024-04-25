@@ -13,7 +13,7 @@ contract AATest is Test {
     function setUp() public {
         baseURI = "https://gateway.decentralizedscience.org/ipfs/";
         // Import nfts array from .env and split by ' '
-        nfts = vm.envString("nfts", ' ');
+        nfts = vm.envString("nfts", " ");
         aaContract = new AA("DCO2s", "DCO2", baseURI, nfts);
     }
 
@@ -22,10 +22,10 @@ contract AATest is Test {
         address to = address(0x1);
         aaContract.mintNFT(to, 0);
         address dco2scAddress = address(aaContract.dco2sc());
-        console.log("{}",dco2scAddress);
+        console.log("{}", dco2scAddress);
         //assertEq(aaContract.ownerOf(0), to, "Token should be minted to specified address.");
     }
-    
+
     // Test mint all NFTs but -20
 
     // Test Invite Eligible
@@ -33,6 +33,6 @@ contract AATest is Test {
     // test Check If Eligible
 
     // Test Airdrop
-    
+
     // Test Others
 }
